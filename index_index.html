@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>네이버 뉴스제휴 입점전략</title>
+<style>
+:root{
+  --bg:#f3f6f4; --ink:#0b2e21; --muted:#5b6b63; --card:#eef7f1; --green:#03c75a; --deep:#0b2e21; --mid:#2f7d57; --soft:#b8d8c5; --white:#fff;
+  --btn:#ffffff; --btn-ink:#0b2e21;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1512; --ink:#e6f2ea; --muted:#9db3a6; --card:#16231c; --btn:#1b2b22; --btn-ink:#e6f2ea}}
+:root[data-theme="dark"]{--bg:#0e1512; --ink:#e6f2ea; --muted:#9db3a6; --card:#16231c; --btn:#1b2b22; --btn-ink:#e6f2ea}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px;box-sizing:border-box}
+.stage{width:min(100%,960px);aspect-ratio:16/9;position:relative;border-radius:16px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.18);container-type:inline-size}
+.slide{position:absolute;inset:0;padding:5cqw 5.5cqw;display:none;flex-direction:column;box-sizing:border-box}
+.slide.on{display:flex}
+.dark{background:var(--deep);color:var(--white)}
+.light{background:#fff;color:#0b2e21}
+h1{font-size:5.2cqw;margin:0 0 .6cqw;line-height:1.2}
+.sub{font-size:2cqw;margin:0 0 3cqw}
+.dark .sub{color:var(--soft)} .light .sub{color:#5b6b63}
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5cqw}
+.card{border-radius:1.4cqw;padding:2cqw}
+.dark .card{background:rgba(47,125,87,.65)} .dark .card.hi{background:var(--green)}
+.num{font-size:6.2cqw;font-weight:700;line-height:1}
+.lab{font-size:2.1cqw;font-weight:700;margin:1cqw 0 .4cqw}
+.det{font-size:1.5cqw;opacity:.95}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:2.5cqw;margin-top:2.5cqw}
+.rule{background:rgba(255,255,255,.1);border-radius:1.4cqw;padding:1.6cqw 2cqw}
+.rule small{display:block;font-size:1.7cqw;color:var(--soft);margin-bottom:.5cqw}
+.rule b{font-size:2.4cqw}
+.src{margin-top:auto;font-size:1.3cqw}
+.dark .src{color:var(--soft)} .light .src{color:#5b6b63}
+.plan{background:#eef7f1;border-radius:1.4cqw;padding:2cqw}
+.dot{width:4.6cqw;height:4.6cqw;border-radius:50%;background:var(--green);color:#fff;font-weight:700;font-size:2cqw;display:flex;align-items:center;justify-content:center}
+.plan h3{font-size:2.3cqw;margin:1.4cqw 0 .8cqw}
+.plan p{font-size:1.8cqw;margin:0;line-height:1.5;color:#1a1a1a}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6cqw;margin-top:3cqw}
+.step{background:#0b2e21;color:#fff;border-radius:99px;padding:1.3cqw 1cqw;text-align:center;font-weight:700;font-size:1.6cqw}
+.step.last{background:var(--green)}
+.nav{display:flex;align-items:center;gap:12px}
+.nav button{border:0;border-radius:99px;padding:8px 18px;font:inherit;font-size:14px;background:var(--btn);color:var(--btn-ink);cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.nav button:disabled{opacity:.4;cursor:default}
+.nav span{font-size:14px;color:var(--muted);min-width:44px;text-align:center}
+</style>
+</head>
+<body>
+<div class="stage">
+  <section class="slide dark on">
+    <h1>네이버 입점, 올해 합격사 0곳</h1>
+    <p class="sub">2026 뉴스제휴 심사 결과와 달라진 규칙</p>
+    <div class="row">
+      <div class="card"><div class="num">607</div><div class="lab">지원 언론사</div><div class="det">콘텐츠제휴 148 · 검색제휴 459</div></div>
+      <div class="card"><div class="num">243</div><div class="lab">정량평가 통과</div><div class="det">콘텐츠제휴 44 · 검색제휴 199</div></div>
+      <div class="card hi"><div class="num">0</div><div class="lab">최종 합격</div><div class="det">두 부문 모두 기준 미충족</div></div>
+    </div>
+    <div class="rules">
+      <div class="rule"><small>정량 : 정성 배점</small><b>20 : 80 → 50 : 50</b></div>
+      <div class="rule"><small>합격선</small><b>콘텐츠 80→90 · 검색 60→80점</b></div>
+    </div>
+    <div class="src">출처: 네이버 뉴스제휴위원회 2026년 제휴 심사 결과 발표(11/18) 보도 종합</div>
+  </section>
+
+  <section class="slide light">
+    <h1>2027 입점 전략</h1>
+    <p class="sub">접수 12/28~1/29 · 결과 발표 2027년 6월 목표 · 2026년 지원사도 재신청 가능</p>
+    <div class="row">
+      <div class="plan"><div class="dot">1</div><h3>검색제휴 먼저</h3><p>합격선이 80점으로 콘텐츠제휴(90점)보다 낮다. 먼저 진입해 실적을 쌓는다.</p></div>
+      <div class="plan"><div class="dot">2</div><h3>정량 항목 선점</h3><p>11개 정량 항목을 점검하고 기사 생산·탐사 실적을 월 단위로 기록한다.</p></div>
+      <div class="plan"><div class="dot">3</div><h3>정성 항목 대비</h3><p>29개 정성 항목별 자체 점검표를 만들고 12월 세부 공지에 맞춰 보완한다.</p></div>
+    </div>
+    <div class="steps">
+      <div class="step">12월 세부 공지·설명회</div><div class="step">12/28 접수 시작</div><div class="step">1/29 접수 마감</div><div class="step last">2027.6 결과 발표</div>
+    </div>
+    <div class="src">합격 기준 완화·신규 제휴사 수 보장안이 논의 중이며, 12월 중 추가 공지 예정</div>
+  </section>
+</div>
+<div class="nav"><button id="prev">← 이전</button><span id="pos">1 / 2</span><button id="next">다음 →</button></div>
+<script>
+const slides=[...document.querySelectorAll('.slide')];let i=0;
+const prev=document.getElementById('prev'),next=document.getElementById('next'),pos=document.getElementById('pos');
+function go(n){i=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,k)=>s.classList.toggle('on',k===i));pos.textContent=(i+1)+' / '+slides.length;prev.disabled=i===0;next.disabled=i===slides.length-1}
+prev.onclick=()=>go(i-1);next.onclick=()=>go(i+1);
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key===' ')go(i+1);if(e.key==='ArrowLeft')go(i-1)});
+go(0);
+</script>
+</body>
+</html>
